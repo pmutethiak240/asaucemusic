@@ -44,3 +44,17 @@ a:focus-visible {
     border-bottom: 2px solid #ffb000;
 } */
 
+.beat audio {   
+    /* .beat audio means any audio player inside a .beat box */
+    width: 100%;
+    /* width: 100% means be as wide as that box allows */
+}
+
+nav a {
+    display: inline-block;
+    /* inline-block keeps the links side by side while letting that top
+    and bottom space push the rest of the page down properly. */
+    padding: 12px 16px;
+    /* padding adds space inside each link.
+    So the tappable area gets bigger that the word itself */
+}
