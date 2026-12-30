@@ -58,3 +58,7 @@ nav a {
     /* padding adds space inside each link.
     So the tappable area gets bigger that the word itself */
 }
+
+.location {
+    color: #ffd34d;
+}
